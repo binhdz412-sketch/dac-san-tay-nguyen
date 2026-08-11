@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Cà Phê Robusta Ban Mê",
+    "price": 150000,
+    "category": "Đồ uống",
+    "image": "assets/images/caphe.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mật Ong Hoa Cà Phê",
+    "price": 200000,
+    "category": "Nông sản",
+    "image": "assets/images/matong.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Bò Một Nắng Muối Kiến Vàng",
+    "price": 350000,
+    "category": "Thực phẩm khô",
+    "image": "assets/images/bomotnang.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Tiêu Đen Đắk Lắk",
+    "price": 120000,
+    "category": "Nông sản",
+    "image": "assets/images/tieuden.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Rượu Cần Y Mên",
+    "price": 250000,
+    "category": "Đồ uống",
+    "image": "assets/images/ruoucan.jpg"
+  }
+]
