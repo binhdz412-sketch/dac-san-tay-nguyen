@@ -1,0 +1,16 @@
+{
+  "name": "dac-san-tay-nguyen",
+  "version": "1.0.0",
+  "description": "Trang giới thiệu đặc sản Tây Nguyên",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "echo \"Mở file index.html trên trình duyệt hoặc Live Server\""
+  },
+  "keywords": [
+    "dac-san",
+    "tay-nguyen",
+    "web-dev"
+  ],
+  "author": "",
+  "license": "MIT"
+}
